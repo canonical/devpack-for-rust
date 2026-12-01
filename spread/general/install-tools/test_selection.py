@@ -42,6 +42,12 @@ def read_to_exit(master, process, timeout):
             try:
                 output.extend(os.read(master, 65536))
             except OSError:
+                # EOF on the pty: the installer exited and closed its
+                # terminal, but the sudo/snap run wrapper around it can
+                # still be shutting down. Wait for it instead of killing
+                # a successful run.
+                while process.poll() is None and time.monotonic() < deadline:
+                    time.sleep(0.1)
                 break
 
     if process.poll() is None:
