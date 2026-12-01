@@ -3,7 +3,7 @@ devpack-for-rust builds a snap package (https://snapcraft.io/docs/) containing t
 
 ## Folder Structure
 - `snapcraft.yaml`: snap package build configuration
-- `spread.yaml`: snap package test configuration
+- `snapcraft-test.yaml`: snap package test configuration
 - `/spread`: snap package tests
 - `/src`: top-level Rust source code folder
 - `/test`: top-level folder for integration tests
