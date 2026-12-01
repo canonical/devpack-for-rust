@@ -1,5 +1,3 @@
-project: devpack-for-rust
-
 backends:
   craft:
     type: craft

@@ -36,7 +36,7 @@ snapcraft pack --use-lxd
 snapcraft test
 ```
 
-The suite runs on the Ubuntu systems listed in [spread.yaml](./spread.yaml).
+The suite runs on the Ubuntu systems listed in [snapcraft-test.yaml](./snapcraft-test.yaml).
 
 ## License
 
